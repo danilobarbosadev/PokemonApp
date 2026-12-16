@@ -1,5 +1,7 @@
 # Pokédex
-App Android da **Escola Nova Era Tech** que lista Pokémon, permite buscar e abre uma tela de detalhe. Os dados são **100% locais**: não há API, internet nem banco de dados.
+Aplicativo Android nativo desenvolvido em Kotlin e XML, inspirado na Pokédex, que permite explorar, pesquisar e visualizar informações detalhadas sobre Pokémon.
+
+Projeto desenvolvido durante a mentoria da **Escola Nova Era Tech**, com foco na evolução prática em desenvolvimento Android.
 
 
 <img width="260" alt="Screenshot_20260928_140506" src="https://github.com/user-attachments/assets/855ec7ae-c0e5-462b-800c-589339d0d6d7" />
